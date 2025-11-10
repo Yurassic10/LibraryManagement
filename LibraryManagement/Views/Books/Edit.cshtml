@@ -1,0 +1,26 @@
+﻿@model Models.Book
+@{
+    ViewBag.Title = "Edit Book";
+}
+
+<div class="form-container">
+    <h2>Edit Book</h2>
+
+    <form method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="form-group">
+            <label for="Title">Title</label>
+            <input asp-for="Title" id="Title" class="form-input" />
+        </div>
+
+        <div class="form-group">
+            <label for="AuthorId">Author</label>
+            <select asp-for="AuthorId" asp-items="@(new SelectList(ViewBag.Authors, "Id", "Name"))" id="AuthorId" class="form-input select-input">
+                <option value="">-- Select Author --</option>
+            </select>
+        </div>
+
+        <button type="submit" class="save-btn">Save</button>
+    </form>
+</div>

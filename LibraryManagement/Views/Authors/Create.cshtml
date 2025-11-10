@@ -1,0 +1,17 @@
+﻿@model Models.Author
+@{
+    ViewBag.Title = "Add Author";
+}
+<link rel="stylesheet" href="~/css/style.css" />
+
+<div class="form-container">
+    <h2>Add Author</h2>
+
+    <form method="post" asp-action="Create">
+        <div class="form-group">
+            <label for="Name">Name</label>
+            <input asp-for="Name" id="Name" class="form-input" />
+        </div>
+        <button type="submit" class="save-btn">Save</button>
+    </form>
+</div>
